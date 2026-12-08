@@ -1,0 +1,414 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Wishlist de Navidad</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #F7F4EC;
+            color: #5D6655;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #E5EADD;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            font-family: Georgia, serif;
+            font-size: 38px;
+            color: #52634D;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        nav {
+            background: #87977D;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 14px;
+        }
+
+        h2 {
+            text-align: center;
+            font-family: Georgia, serif;
+            color: #52634D;
+            margin: 35px 0 20px;
+        }
+
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 22px;
+            padding: 20px 7%;
+        }
+
+        .tarjeta {
+            background: #FFFDF8;
+            border: 1px solid #E5E0D5;
+            border-radius: 8px;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .tarjeta img {
+            width: 100%;
+            height: 230px;
+            object-fit: contain;
+            margin-bottom: 12px;
+        }
+
+        .tarjeta h3 {
+            font-family: Georgia, serif;
+            font-size: 17px;
+            color: #52634D;
+            margin-bottom: 10px;
+        }
+
+        .tarjeta p {
+            font-size: 13px;
+            color: #9B896D;
+        }
+
+        footer {
+            background: #87977D;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 500px) {
+            header h1 {
+                font-size: 30px;
+            }
+
+            nav a {
+                margin: 0 6px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mi Wishlist ♡</h1>
+        <p>Mis pequeños deseos para esta Navidad</p>
+    </header>
+
+     <h2 id="libros">♡ Libros ♡</h2>
+
+    <section class="productos">
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE_tgCkBPlxVZSfK2hGOV3rAlfKrViaBsvnORsf-Avxg&s=10 " alt="La teoría de Kim parte 1">
+            <h3>La teoría de Kim - Parte 1</h3>
+            <p>Precio: $21.900</p>
+            <p>En ese precio esta en el alerce literario</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuLY1vqb2z5oLD9I0999gAmqP2YG9OwF0WCwGdPuXwhXtloLkBZQxXz_k&s=10" alt="La teoría de Kim parte 2">
+            <h3>La teoría de Kim - Parte 2</h3>
+            <p>Precio: $25.900</p>
+            <p>En ese precio esta en el alerce literario</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqS9nXuGML9LSxOj2rSFP8d-UQdOcTYUqkyqhkA4t0JQ&s=10" alt="Alas de estrella">
+            <h3>Alas de estrella</h3>
+            <p>Precio: $22.900</p>
+            <p>En ese precio esta en el alerce literario</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRncIPa6-zl4-Ln8C-xvZ04U4vW2aUj2wJ4Gq_ByJw89w&s=10"alt="Alas de ensueño">
+            <h3>Alas de ensueño</h3>
+            <p>Precio: $22.900</p>
+            <p>En ese precio esta en el alerce literario</p>
+        </div>
+
+       <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfnn9CF_47x7Z0Za27FLlwVrAL2_xkzG-v6iCCDgnBmg&s=10" alt="Casa de corazones">
+            <h3>Casa de corazones</h3>
+            <p>Precio: $14.990 </p>
+            <p>En ese precio esta en el alerce literario</p>
+        </div>
+      
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2k-deXwRxjf6hm81ATCV60FsbWAwOIItx8fugIylf0g&s=10" alt="Tuyo, con pasión">
+            <h3>Tuyo, con pasión</h3>
+            <p>Precio: $14.900</p>
+            <p>En ese precio esta en el alerce literario</p>
+            <p>Si van a comprar un libro que sea este porfis</p>
+        </div>
+      
+         <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgeyiM-Bx8a7kiRBo5AdLIo-QxpMbpIoB-wNTzQ8FYhQ&s=10" alt="Lady Susan">
+            <h3>Lady Susan</h3>
+            <p>Precio: $9.900</p>
+            <p>En ese precio esta en el alerce literario</p>
+        </div>
+      
+         <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS_QvJqllaem9D2XCeq-ZDTAZ_hBnBhIVGeKPTYphYvQ&s=10" alt="Sentido y sensibilidad">
+            <h3>Sentido y sensibilidad</h3>
+            <p>Precio: $13.000</p>
+            <p>En ese precio esta en el alerce literario</p>
+        </div>
+
+         <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL5dFA_q5TjD3PI31DqiWbcXUP3umSHnap3GZsG2hItg&s=10" alt="La Odisea">
+            <h3>La Odisea</h3>
+            <p>Precio: $15.000</p>
+            <p>En ese precio esta en el alerce literario</p>
+        </div>
+
+         <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrMV1O0z2pPb9uht4LJZ_u-CNYQ1vaexPnSsWRwKi3DQ&s=10" alt="Emma">
+            <h3>Emma</h3>
+            <p>Precio: $16.000</p>
+            <p>En ese precio esta en el alerce literario</p>
+        </div>
+
+         <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFevKC1EC9ynFvBaIMw2RcMRD6e6Ur2q67onK4XGWa3aIskx3k7VQFhgo&s=10" alt="Jane Eyre">
+            <h3>Jane Eyre</h3>
+            <p>Precio: $18.000</p>
+            <p>En ese precio esta en el alerce literario</p>
+        </div>
+
+         <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHPT9IlQJn0QynIMh9-hmdJFr8ySALYgSp9SXmxfy46g&s=10 " alt="El gato que amaba los libros">
+            <h3>El gato que amaba los libros</h3>
+            <p>Precio: $18.000</p>
+            <p>En ese precio esta en el alerce literario</p>
+        </div>
+
+         <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYoQR_KuBJyy3DTwC_l_yKlb8XF4jzyuf-ReiTxdvNUg&s=10" alt="Pétalos de papel">
+            <h3>Pétalos de papel</h3>
+            <p>Precio: $21.000</p>
+            <p>En ese precio esta en el alerce literario</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUSPwBrxLCkIl70z2_u47F8SVzyF2XiVF2dMafoB7XPQ&s=10" alt="El arte de ser nosotros"
+            <h3>El arte de ser nosotros</h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO0bgDNo2qAS3gbf2PpL16h5M6Qm35DfGKAk_8niLWFw&s=10" alt="La hipótesis del amor">
+            <h3>La hipótesis del amor</h3> 
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiGo2rIEEG__9SDj6nR9NKBIX7_UP47H3oYnuhq92vpQ&s=10" alt="El gato que cuidaba las bibliotecas">
+            <h3>El gato que cuidaba las bibliotecas </h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnv_mwWG9KFQR3ZP_00i4g9mSrdQ65crNVcwDTJ6O37A&s=10" alt="La librería mágica de los cerezos en flor">
+            <h3>La librería mágica de los cerezos en flor</h3>
+            
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvOsg0wjKskqQFOhWEf0rFVwMPYF7q1gFf2uUl-JJR3A&s=10" alt="La hija del veneno">
+            <h3>La hija del veneno</h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk6SkVfap-Qj_0kRn8efQL5EHCDT14EObYQW1WTjkNkA&s=10" alt="La balada de las tres lunas">
+            <h3>La balada de las tres lunas</h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwRBOKzIKnP4I2SKXuN1VWvJKOP-GU5hu0E4JySWNJJg&s=10" alt="Donde canta la oscuridad">
+            <h3>Donde canta la oscuridad</h3>
+            
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAGvf8ncIKYAHO9Vd2LNQl7LCHgc8q4ee_fNwV0_MKBQ&s=10" alt="Herederas de sombras">
+            <h3>Herederas de sombras</h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpzCFOqFDxfPrkiaOGU36elNfQuHgU-4xxzX9ISYCA0w&s" alt="Fairydale">
+            <h3>Fairydale</h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQOvsf5XavWhp35xgCw2sdaXaKYhl3fpZWpMajy7t8xQ&s=10" alt="La decimotercera hija">
+            <h3>La decimotercera hija</h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc7BYZFKivA5h0WZhuMPiGptOaOqaLVyCIDUt9rAztrg&s=10" alt="Novia">
+            <h3>Novia</h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQef-JXzUVjORCdj8FaiDC4AR2TFF0gEWzwtzTfWPFPwA&s=10" alt="El hechizo más oscuro">
+            <h3>El hechizo más oscuro</h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs2GpMO2u9TFufJmfaan_V7pkrqeN3Hl67ZQchi5fGpw&s=10" alt="Un edén de huesos en flor">
+            <h3>Un edén de huesos en flor</h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="data:image/jpeg;base64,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" alt="Matar un reino">
+            <h3>Matar un reino</h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzOcED5GuOBFVc_AupDxoQ2SJVCxCJMWzeX_974mj6Ug&s=10" alt="La emperatriz poeta">
+            <h3>La emperatriz poeta</h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4j4vBwK_yV9z0uHyXhyiQeSlrtZc79azFui8vu2o4qw&s=10" alt="De princesa a caballero">
+            <h3>De princesa a caballero</h3>
+             
+        </div>   
+    </section>
+
+    <h2 id="arte">♡ Arte y pintura ♡</h2>
+    <section class="productos">
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_rn2gfQhnCPZh-dp3PtHicmVLuN7d-3JoIQLrDN8Rdg&s=10" alt="Pinceles">
+            <h3>Pinceles para pintar</h3>
+            <p>Esos de la imagen </p> 
+        </div>
+
+         <div class="tarjeta">
+            <img src="https://i.pinimg.com/736x/95/d4/d2/95d4d213216b6b93f2342153b9c3db8e.jpg" alt="Organizador de pinceles">
+            <h3>Organizador de pinceles</h3>
+             
+        </div>
+    </section>
+
+    <h2 id="belleza">♡ Belleza ♡</h2>
+    <section class="productos">
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv_eImHLuuIvwHB6CvUEQs4-bHJMZkbBKCV9vq1Uz7zU3S0SPFiLNT8_E&s=10" alt="Delineador">
+            <h3>Delineador de ojos tipo plumon</h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8U5toQWrOuCdVISffQZnplX7RDiVZiKILgz6zX4pGjxy0a_Z4sV6HBvN5&s=10"" alt="Labiales">
+            <h3>Labiales</h3>
+            
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://media.istockphoto.com/id/155388050/es/foto/pule-las-u%C3%B1as.jpg?s=612x612&w=0&k=20&c=5_KoGyRSDk_1fjC2Y35ery7UsPblnIZjuws6QX2uOpo=" alt="Esmaltes">
+            <h3>Esmaltes de uñas</h3>
+            
+        </div>
+
+    </section>
+
+    <h2 id="accesorios">♡ Accesorios ♡</h2>
+    <section class="productos">
+        <div class="tarjeta">
+            <img src="https://www.bennav.cl/wp-content/uploads/2020/06/9632523_1.jpg" alt="Aros">
+            <h3>Aros plateados</h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA8k8kOtvPWhp5mZtCkkmSbeHbTbwy1c82s8pTgzseaA&s=10" alt="Pulsera">
+            <h3>Pulsera plateada</h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://m.media-amazon.com/images/I/81fLHtRXHZL.jpg" alt="Accesorios para libros">
+            <h3>Soporte para paginas</h3>
+             
+        </div>
+    </section>
+
+    <h2 id="otros">♡ Otros regalitos ♡</h2>
+    <section class="productos">
+        <div class="tarjeta">
+            <img src="https://cl-cenco-pim-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/3840x0/filters:quality(75)/prd-cl/product-medias/2e12e79e-3745-4955-aac4-f269c3164d3a/MKQHYMZKQO/MKQHYMZKQO-1/1694034425034-MKQHYMZKQO-1-2.png" alt="Pijama">
+            <h3>Pijama </h3>
+             
+        </div>
+
+        <div class="tarjeta">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_934825-CBT112353883789_052026-O-pantuflas-cruzadas-de-peluche-para-mujer-hogar.webp" alt="Pantuflas">
+            <h3>Pantuflas</h3>
+             
+        </div> 
+      <div class="tarjeta">
+            <img src="https://i.pinimg.com/736x/62/67/f9/6267f9535e128ae2ff0dd87593dd7714.jpg" alt="Perfumes o colonias dulces">
+            <h3>Perfumes o colonias dulces </h3>
+             
+       </div>
+       <div class="tarjeta">
+            <img src="https://i.pinimg.com/736x/12/b4/d8/12b4d8c42a61c08dfbbe09d60fef1b6f.jpg" alt="Crema corporal">
+            <h3>Crema corporal </h3>
+              
+       </div>    
+        <div class="tarjeta">
+            <img src="https://i.pinimg.com/736x/7b/88/f5/7b88f51718fd2a96ad4b9bb93feecfab.jpg" alt="Exfoliante corporal">
+            <h3>Exfoliante corporal </h3>  
+       </div>  
+       
+         <div class="tarjeta">
+            <img src="https://i.pinimg.com/736x/31/7c/7c/317c7cf5ed590928d942ece529b5f12d.jpg" alt="sabanas de cama">
+            <h3>Sabanas de cama </h3>  
+       </div>  
+    </section>
+
+    <footer>
+        <p>Hecho con mucho cariño ♡</p>
+        <p>Mi Wishlist de Navidad 2026</p>
+    </footer>
+
+</body>
+</html>
+ 
